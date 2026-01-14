@@ -1,0 +1,2 @@
+For the original project we used the dataset : "https://www.kaggle.com/datasets/mohamedafsal007/house-price-dataset-of-india"
+To be able to use the project without any changes download the dataset, update the name in "src/config.py" and add the csv to "<project_root>/data/raw/".
